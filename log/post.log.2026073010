@@ -1,0 +1,6 @@
+time="2026-07-30 10:42:15.015" level=INFO source=E:/张朝阳Go/post/database/gorm/connection.go:85 msg="ping post db"
+time="2026-07-30 10:42:48.900" level=INFO source=E:/张朝阳Go/post/database/gorm/connection.go:85 msg="ping post db"
+time="2026-07-30 10:43:00.001" level=INFO source=E:/张朝阳Go/post/database/gorm/connection.go:85 msg="ping post db"
+time="2026-07-30 10:44:00.000" level=INFO source=E:/张朝阳Go/post/database/gorm/connection.go:85 msg="ping post db"
+time="2026-07-30 10:45:00.000" level=INFO source=E:/张朝阳Go/post/database/gorm/connection.go:85 msg="ping post db"
+time="2026-07-30 10:45:48.787" level=INFO source=E:/张朝阳Go/post/main.go:58 msg="receive sigbalinterrupt, going to exit"

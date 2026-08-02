@@ -1,0 +1,5 @@
+time="2026-07-28 17:37:52.239" level=INFO source=E:/张朝阳Go/post/handler/gin/user.go:146 msg=GetUserInfo uid=3 name=test1
+time="2026-07-28 17:38:07.816" level=INFO source=E:/张朝阳Go/post/handler/gin/user.go:146 msg=GetUserInfo uid=3 name=test1
+time="2026-07-28 17:57:00.015" level=INFO source=E:/张朝阳Go/post/database/gorm/connection.go:85 msg="ping post db"
+time="2026-07-28 17:58:00.001" level=INFO source=E:/张朝阳Go/post/database/gorm/connection.go:85 msg="ping post db"
+time="2026-07-28 17:59:00.001" level=INFO source=E:/张朝阳Go/post/database/gorm/connection.go:85 msg="ping post db"

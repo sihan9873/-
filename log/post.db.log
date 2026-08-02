@@ -1,0 +1,63 @@
+
+2026/07/26 17:55:59 E:/张朝阳Go/post/database/gorm/user.go:20
+[16.187ms] [rows:1] INSERT INTO `user` (`name`,`password`) VALUES ('dqq','e10adc3949ba59abbe56e057f20f883e')
+
+2026/07/26 17:55:59 E:/张朝阳Go/post/database/gorm/user.go:20 Error 1062 (23000): Duplicate entry 'dqq' for key 'idx_name'
+[2.115ms] [rows:0] INSERT INTO `user` (`name`,`password`) VALUES ('dqq','e10adc3949ba59abbe56e057f20f883e')
+
+2026/07/27 16:30:46 E:/张朝阳Go/post/database/gorm/user.go:21
+[7.538ms] [rows:1] INSERT INTO `user` (`name`,`password`) VALUES ('test1','e10adc3949ba59abbe56e057f20f883e')
+
+2026/07/27 16:30:56 E:/张朝阳Go/post/database/gorm/user.go:91
+[1.454ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2026/07/27 16:31:07 E:/张朝阳Go/post/database/gorm/user.go:91
+[0.546ms] [rows:1] SELECT * FROM `user` WHERE name='test1' ORDER BY `user`.`id` LIMIT 1
+
+2026/07/27 16:33:07 E:/张朝阳Go/post/database/gorm/user.go:61
+[3.745ms] [rows:1] UPDATE `user` SET `password`='96e79218965eb72c92a549dd5a330112' WHERE id = 3 and password = 'e10adc3949ba59abbe56e057f20f883e'
+
+2026/07/27 16:33:26 E:/张朝阳Go/post/database/gorm/user.go:91
+[1.183ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2026/07/27 16:33:42 E:/张朝阳Go/post/database/gorm/user.go:91
+[0.831ms] [rows:1] SELECT * FROM `user` WHERE name='test1' ORDER BY `user`.`id` LIMIT 1
+
+2026/07/27 16:33:48 E:/张朝阳Go/post/database/gorm/user.go:91
+[0.506ms] [rows:1] SELECT * FROM `user` WHERE name='test1' ORDER BY `user`.`id` LIMIT 1
+
+2026/07/27 17:50:28 E:/张朝阳Go/post/database/gorm/user.go:91
+[2.688ms] [rows:1] SELECT * FROM `user` WHERE name='test1' ORDER BY `user`.`id` LIMIT 1
+
+2026/07/28 17:37:52 E:/张朝阳Go/post/database/gorm/user.go:77
+[2.523ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 3 ORDER BY `user`.`id` LIMIT 1
+
+2026/07/28 17:38:07 E:/张朝阳Go/post/database/gorm/user.go:77
+[1.002ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 3 ORDER BY `user`.`id` LIMIT 1
+
+2026/07/28 18:26:13 E:/张朝阳Go/post/database/gorm/user.go:77
+[2.848ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 3 ORDER BY `user`.`id` LIMIT 1
+
+2026/08/01 20:58:15 E:/张朝阳Go/post/database/gorm/user.go:91
+[3.560ms] [rows:1] SELECT * FROM `user` WHERE name='test1' ORDER BY `user`.`id` LIMIT 1
+
+2026/08/02 11:52:54 E:/张朝阳Go/post/database/gorm/user.go:91
+[3.431ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2026/08/02 11:55:48 E:/张朝阳Go/post/database/gorm/user.go:91
+[0.514ms] [rows:1] SELECT * FROM `user` WHERE name='test1' ORDER BY `user`.`id` LIMIT 1
+
+2026/08/02 17:43:30 E:/张朝阳Go/post/database/gorm/user.go:91
+[3.168ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2026/08/02 18:28:15 E:/张朝阳Go/post/database/gorm/user.go:21 Error 1062 (23000): Duplicate entry 'dqq' for key 'idx_name'
+[7.918ms] [rows:0] INSERT INTO `user` (`name`,`password`) VALUES ('dqq','e10adc3949ba59abbe56e057f20f883e')
+
+2026/08/02 18:28:15 E:/张朝阳Go/post/database/gorm/user.go:41
+[5.868ms] [rows:1] DELETE FROM `user` WHERE `user`.`id` = 1
+
+2026/08/02 18:28:15 E:/张朝阳Go/post/database/gorm/user.go:41
+[0.000ms] [rows:0] DELETE FROM `user` WHERE `user`.`id` = 1
+
+2026/08/02 18:28:15 E:/张朝阳Go/post/database/gorm/user.go:61
+[1.058ms] [rows:0] UPDATE `user` SET `password`='c33367701511b4f6020ec61ded352059' WHERE id = 1 and password = 'e10adc3949ba59abbe56e057f20f883e'

@@ -1,0 +1,9 @@
+# 数据库连接的各项参数
+# 放在配置文件中方便查询和修改,与代码隔离,更安全
+post:
+  host: localhost
+  port: 3306
+  user: tester
+  pass: 123456
+  log: post.db.log
+  # gorm的日志会输出到这个文件中
